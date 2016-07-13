@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5acfc472_03784e5e",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-13T22:14:14Z",
+      "side": 1,
+      "message": "We\u0027ve decided to use BSD (3 clause) license instead of Apache.",
+      "revId": "a2cf73ad81a1c296299a384cfc0b2c92b889f238",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_23a4721d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-13T22:14:14Z",
+      "side": 1,
+      "message": "Nit: add empty line here",
+      "revId": "a2cf73ad81a1c296299a384cfc0b2c92b889f238",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
