@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5acfc472_eba334ad",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-14T19:12:47Z",
+      "side": 1,
+      "message": "nit: space between ){",
+      "revId": "d4e158c8a2d7c9be7d6a893b976269bbcd9deaf5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_aba92c91",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-14T19:12:47Z",
+      "side": 1,
+      "message": "nit: extra newline here",
+      "revId": "d4e158c8a2d7c9be7d6a893b976269bbcd9deaf5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_4bba60ce",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-14T19:12:47Z",
+      "side": 1,
+      "message": "nit: ditto",
+      "revId": "d4e158c8a2d7c9be7d6a893b976269bbcd9deaf5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
