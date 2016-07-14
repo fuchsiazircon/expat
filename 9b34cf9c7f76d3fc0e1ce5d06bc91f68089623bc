@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5acfc472_cb7bd0d3",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-14T19:28:56Z",
+      "side": 1,
+      "message": "can you rename this to just \"expat_config\"?",
+      "revId": "9b34cf9c7f76d3fc0e1ce5d06bc91f68089623bc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5acfc472_ebd254dc",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-07-14T19:28:56Z",
+      "side": 1,
+      "message": "expat.h should be in public, not in sources:\n\npublic \u003d [\n  \"expat/lib/expat.h\",\n]",
+      "revId": "9b34cf9c7f76d3fc0e1ce5d06bc91f68089623bc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
