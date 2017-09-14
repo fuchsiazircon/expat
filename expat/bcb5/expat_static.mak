@@ -46,7 +46,7 @@ CFLAG1 = -O2 -X- -a8 -b -k- -vi -q -tWM -c
 IDLCFLAGS = -I$(BCB)\include
 PFLAGS = -N2Release\obj\libexpat_static -N0Release\obj\libexpat_static -$Y- -$L- -$D-
 RFLAGS = /l 0x409 /d "NDEBUG" /i$(BCB)\include
-AFLAGS = /mx /w2 /zn
+AFLAGS = /zx /w2 /zn
 LFLAGS = 
 # ---------------------------------------------------------------------------
 ALLOBJ = $(OBJFILES)

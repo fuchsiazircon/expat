@@ -46,7 +46,7 @@ CFLAG1 = -O2 -X- -a8 -b -k- -vi -q -tWM -I..\lib -c
 IDLCFLAGS = -I$(BCB)\include
 PFLAGS = -N2Release\obj\xmlwf -N0Release\obj\xmlwf -$Y- -$L- -$D-
 RFLAGS = /l 0x409 /d "NDEBUG" /i$(BCB)\include
-AFLAGS = /mx /w2 /zn
+AFLAGS = /zx /w2 /zn
 LFLAGS = -IRelease\obj\xmlwf -D"" -ap -Tpe -x -Gn -q
 # ---------------------------------------------------------------------------
 ALLOBJ = c0x32.obj $(OBJFILES)

@@ -47,7 +47,7 @@ IDLCFLAGS = -I$(BCB)\include
 PFLAGS = -N2Release\obj\libexpatw_static -N0Release\obj\libexpatw_static -$Y- -$L- \
     -$D-
 RFLAGS = /l 0x409 /d "NDEBUG" /i$(BCB)\include
-AFLAGS = /mx /w2 /zn
+AFLAGS = /zx /w2 /zn
 LFLAGS = 
 # ---------------------------------------------------------------------------
 ALLOBJ = $(OBJFILES)

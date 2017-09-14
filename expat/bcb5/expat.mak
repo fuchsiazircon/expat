@@ -46,7 +46,7 @@ CFLAG1 = -WD -O2 -X- -a8 -b -k- -vi -q -tWM -c -tWD
 IDLCFLAGS = -I$(BCB)\include
 PFLAGS = -N2Release\obj\libexpat -N0Release\obj\libexpat -$Y- -$L- -$D-
 RFLAGS = /l 0x409 /d "NDEBUG" /i$(BCB)\include
-AFLAGS = /mx /w2 /zn
+AFLAGS = /zx /w2 /zn
 LFLAGS = -IRelease\obj\libexpat -D"" -aa -Tpd -x -Gn -Gi -q
 # ---------------------------------------------------------------------------
 ALLOBJ = c0d32.obj $(OBJFILES)

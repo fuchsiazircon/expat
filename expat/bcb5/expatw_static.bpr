@@ -37,7 +37,7 @@
     <PFLAGS value="-N2Release\obj\libexpatw_static -N0Release\obj\libexpatw_static -$Y- -$L- 
       -$D-"/>
     <RFLAGS value="/l 0x409 /d &quot;NDEBUG&quot; /i$(BCB)\include"/>
-    <AFLAGS value="/mx /w2 /zn"/>
+    <AFLAGS value="/zx /w2 /zn"/>
     <LFLAGS value=""/>
   </OPTIONS>
   <LINKER>
