@@ -1,0 +1,6 @@
+Name: expat
+Upstream git: https://github.com/libexpat/libexpat
+URL: https://libexpat.github.io/
+Description:
+
+A stream-oriented XML parser library.
