@@ -12,9 +12,7 @@ config("expat_config") {
 
 source_set("expat") {
   public_configs = [ ":expat_config" ]
-  public = [
-    "expat/lib/expat.h",
-  ]
+  public = [ "expat/lib/expat.h" ]
   sources = [
     "expat/lib/amigaconfig.h",
     "expat/lib/ascii.h",
@@ -37,4 +35,5 @@ source_set("expat") {
     "expat/lib/xmltok_impl.h",
     "expat/lib/xmltok_ns.c",
   ]
+  cflags = [ "-Wno-conversion" ]
 }
