@@ -8,6 +8,7 @@ config("expat_config") {
     "expat/vms",
   ]
   defines = [ "HAVE_EXPAT_CONFIG_H" ]
+  cflags = [ "-Wno-conversion" ]
 }
 
 source_set("expat") {
@@ -35,5 +36,4 @@ source_set("expat") {
     "expat/lib/xmltok_impl.h",
     "expat/lib/xmltok_ns.c",
   ]
-  cflags = [ "-Wno-conversion" ]
 }
