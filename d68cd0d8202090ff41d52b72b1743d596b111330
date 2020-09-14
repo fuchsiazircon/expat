@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5818f98_75da3fe2",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2020-09-14T06:23:18Z",
+      "side": 1,
+      "message": "Can you add a comment explaining why this needs to be put in a public config that will be inherited by dependents?",
+      "revId": "d68cd0d8202090ff41d52b72b1743d596b111330",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
