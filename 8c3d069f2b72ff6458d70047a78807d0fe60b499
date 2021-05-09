@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "757739d6_e76cfd95",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-05-09T18:27:58Z",
+      "side": 1,
+      "message": "Cflags on expat?",
+      "revId": "8c3d069f2b72ff6458d70047a78807d0fe60b499",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
