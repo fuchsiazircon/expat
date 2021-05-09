@@ -16,6 +16,24 @@
       "message": "Cflags on expat?",
       "revId": "8c3d069f2b72ff6458d70047a78807d0fe60b499",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2addb2d_a67c662c",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 30935
+      },
+      "writtenOn": "2021-05-09T18:34:46Z",
+      "side": 1,
+      "message": "What do you mean? \"foo_warnings\" is used in  other third_party deps, so I went with this form.",
+      "parentUuid": "757739d6_e76cfd95",
+      "revId": "8c3d069f2b72ff6458d70047a78807d0fe60b499",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
