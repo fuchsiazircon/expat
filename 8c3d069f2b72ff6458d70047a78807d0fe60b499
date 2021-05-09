@@ -52,6 +52,24 @@
       "parentUuid": "e2addb2d_a67c662c",
       "revId": "8c3d069f2b72ff6458d70047a78807d0fe60b499",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36018f5d_6ef15338",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-05-09T18:42:09Z",
+      "side": 1,
+      "message": "nvm ty",
+      "parentUuid": "e2addb2d_a67c662c",
+      "revId": "8c3d069f2b72ff6458d70047a78807d0fe60b499",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
