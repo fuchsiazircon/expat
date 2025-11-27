@@ -169,7 +169,9 @@ if WITH_XMLWF
 	[ -d $(builddir)/tests/xmlconf ] || $(MAKE) extract-xmlts-zip  # vpath workaround
 	$(MAKE) -C lib
 	$(MAKE) -C xmlwf
-	$(srcdir)/tests/xmltest.sh "$(abs_builddir)/run.sh $(abs_builddir)/xmlwf/xmlwf@EXEEXT@" 2>&1 | tee $(builddir)/tests/xmltest.log
+	set -o pipefail ; \
+		$(srcdir)/tests/xmltest.sh "$(abs_builddir)/run.sh $(abs_builddir)/xmlwf/xmlwf@EXEEXT@" 2>&1 \
+		| tee $(builddir)/tests/xmltest.log
 	$(srcdir)/fix-xmltest-log.sh $(builddir)/tests/xmltest.log
 	diff -u $(srcdir)/tests/xmltest.log.expected $(builddir)/tests/xmltest.log
 else
